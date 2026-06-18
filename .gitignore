@@ -1,0 +1,42 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---- Xcode ----
+## User settings
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+## Build generated
+build/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+
+## CocoaPods / Carthage (not used here, ignored for safety)
+Pods/
+Carthage/Build/
+
+# ---- Vendor SDK binaries (obtain from Mastercard, see README) ----
+# Proprietary Gateway / uSDK xcframeworks are NOT redistributed in this repo.
+Mobile_SDK_iOS-2-2/
+*.xcframework
+
+# ---- Secrets / local config ----
+# Never commit real credentials. GatewayConfig.swift ships with placeholders.
+Secrets.xcconfig
+*.pem
+*.cer
+*.p12
